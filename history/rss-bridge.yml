@@ -1,7 +1,7 @@
 url: $RSSBRIDGE
-status: up
-code: 200
-responseTime: 11356
-lastUpdated: 2026-12-12T12:12:32.388Z
+status: down
+code: 429
+responseTime: 61
+lastUpdated: 2026-12-12T18:44:14.779Z
 startTime: 2022-12-25T00:27:37.000Z
 generator: Upptime <https://github.com/upptime/upptime>
