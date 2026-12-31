@@ -1,7 +1,7 @@
 url: $RSSBOX
-status: down
-code: 429
-responseTime: 25
-lastUpdated: 2026-12-31T15:30:48.922Z
+status: up
+code: 200
+responseTime: 23334
+lastUpdated: 2026-12-31T21:29:58.095Z
 startTime: 2022-12-25T00:27:35.000Z
 generator: Upptime <https://github.com/upptime/upptime>
